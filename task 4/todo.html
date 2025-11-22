@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand small">To-Do App</h1>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="todo.html">To-Do</a>
+        <a href="products.html">Products</a>
+      </nav>
+      <button class="menu-btn" aria-label="Open menu" onclick="toggleMobileNav()">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>To-Do List</h2>
+
+      <form id="taskForm" class="todo-form" onsubmit="event.preventDefault(); addTask();">
+        <input id="taskInput" type="text" placeholder="Enter new task..." aria-label="Task">
+        <select id="prioritySelect" aria-label="Priority">
+          <option value="low">Low</option>
+          <option value="medium" selected>Medium</option>
+          <option value="high">High</option>
+        </select>
+        <button class="btn" type="submit">Add Task</button>
+        <button class="btn outline" type="button" onclick="clearAll()">Clear All</button>
+      </form>
+
+      <ul id="taskList" class="task-list" aria-live="polite"></ul>
+    </section>
+  </main>
+
+  <script src="todo.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

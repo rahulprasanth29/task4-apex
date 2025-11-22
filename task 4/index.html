@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rahul – Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">Rahul Prasanth</h1>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="todo.html">To-Do App</a>
+        <a href="products.html">Products</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-btn" aria-label="Open menu" onclick="toggleMobileNav()">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <!-- USING UPLOADED IMAGE PATH (developer provided) -->
+      <img src="/mnt/data/1ef4b3ec-8a02-421d-9402-e70db0e0850b.png" alt="Task Cover" class="hero-img">
+      <div class="hero-content container">
+        <h2>Full Project Implementation — Task 4</h2>
+        <p>Combined Portfolio · To-Do (localStorage) · Product Listing with filter & sort</p>
+        <p class="cta-row">
+          <a class="btn" href="todo.html">Open To-Do App</a>
+          <a class="btn outline" href="products.html">Open Products</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="about" class="container card">
+      <h3>About Me</h3>
+      <p>I am a Web Developer focused on clean UI and JavaScript interactivity. This site demonstrates responsive design, localStorage persistence, and dynamic filtering/sorting.</p>
+    </section>
+
+    <section id="projects" class="container card">
+      <h3>Projects Included</h3>
+      <ul>
+        <li>Portfolio (this page)</li>
+        <li>To-Do List App (with localStorage)</li>
+        <li>Product Listing Page (filter & sort)</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="container card">
+      <h3>Contact</h3>
+      <p>Email: <a href="mailto:example@gmail.com">example@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> Rahul Prasanth — Web Development Internship Task</div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Products</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand small">Products</h1>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="todo.html">To-Do</a>
+        <a href="products.html">Products</a>
+      </nav>
+      <button class="menu-btn" aria-label="Open menu" onclick="toggleMobileNav()">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Product Listing</h2>
+
+      <div class="controls">
+        <label>
+          Category:
+          <select id="categoryFilter" onchange="applyFilters()">
+            <option value="all">All</option>
+            <option value="electronics">Electronics</option>
+            <option value="clothes">Clothes</option>
+            <option value="home">Home</option>
+          </select>
+        </label>
+
+        <label>
+          Sort by:
+          <select id="sortSelect" onchange="applyFilters()">
+            <option value="none">Default</option>
+            <option value="price-asc">Price: Low → High</option>
+            <option value="price-desc">Price: High → Low</option>
+            <option value="rating-desc">Rating: High → Low</option>
+          </select>
+        </label>
+
+        <label>
+          Search:
+          <input id="searchInput" oninput="applyFilters()" placeholder="Search products...">
+        </label>
+      </div>
+
+      <div id="productContainer" class="product-grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="products.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
